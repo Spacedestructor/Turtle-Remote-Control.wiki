@@ -1,6 +1,6 @@
 When your looking at this Page, most likely your either a Contributor to this Repository or a User who just encountered an Error or Status Info and wants to know more about the Op Code you Received.
 
-Detailed Information about the Packet Structure and the structure in the "data" Field is available on the Packet Page.
+Detailed Information about the Packet Structure and the structure in the "data" Field is available on the [Packet Page](https://github.com/Spacedestructor/Turtle-Remote-Control/wiki/Packet-Structure).
 
 This is a Complete list of all Op Code Ranges and a brief description about Specific Op Codes within these Ranges.
 1. `100-199` Identification and updating of Identification related data. (Such as: Initial Identification, updating specific Identification related data or removal of Identification related data.)
