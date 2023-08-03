@@ -13,7 +13,7 @@ This is a Complete list of all Op Code Ranges and a brief description about Spec
 ***
 
 3. 300-399 Web Interface Communication to and from the Web-socket. (This Contains anything not covered by the 100 and 400 Range. Like Requesting Information about devices, what instruction/list of instructions the device should perform etc. This might in the future also contain live streaming Status updates of the last selected device to the Web Interface.)
-	1. 300 The Web Interface has been given a new Device or List of Devices the User is allowed to Control.
+	1. 300 If send by the Web-socket the Web Interface has been given a new Device or List of Devices the User is allowed to Control. If send by the Web Interface this Informs the Web-socket what User has Logged in to the Web Interface.
 	2. 301 The Web Interface is Requesting Information about a Specific Device.
 
 ***
