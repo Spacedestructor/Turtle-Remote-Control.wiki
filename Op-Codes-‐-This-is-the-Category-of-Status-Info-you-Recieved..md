@@ -5,7 +5,7 @@ Detailed Information about the Packet Structure and the structure in the "data" 
 This is a Complete list of all Op Code Ranges and a brief description about Specific Op Codes within these Ranges.
 1. `100-199` Identification and updating of Identification related data. (Such as: Initial Identification, updating specific Identification related data or removal of Identification related data.)
 	1. `100` Initial Identification of the Web Interface, Turtle, Computer or Pocket Computer upon establishing Connection to the Web-socket.
-
+	1. `199` Disconnect Notification from a Web Interface, Turtle, Computer or Pocket Computer.
 ***
 
 2. `200-299` Turtle, Computer and Pocket Computer Data Transfer to and from the Web-socket. (This contains anything not covered by the `100` and `400` Range. like Status updates, instructions/list of instructions the device should perform etc.)
