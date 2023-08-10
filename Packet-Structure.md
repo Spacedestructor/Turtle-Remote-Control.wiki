@@ -2,14 +2,10 @@ If your reading this Page, your most likely either a Contributor to this Reposit
 
 If a Field is not specifically mentioned in the Structure, then its not used in Packets of that Op Code and can be included Optionally but is advised to be left out to avoid necessary bloating the Packet Size. For Example in `100` the Field `data` is missing because for the Purpose of Identification the Web-socket doesnt require additional Information but Information that can be used for Identification Purposes might still be send as part of other Op Codes, such as the Name of the User that Logged in to the Web Interface from Op Code `300`.
 
-1. `100` - The Packet Structure of this Op Code is as follows: `{ ["source"]: String, ["destination"]: String, ["type"]: Number }`.
-	1. If Send by the Web Interface the String of `source` will be "client", if send by the Web-socket the String will be "server", if send by a Turtle this will be "turtle", if send by a Computer this will be "computer" and if send by a Pocket Computer this will be "pocket".
-	1. The String of `destination` will be the respective counterpart of the Recipient of this Packet.
+1. `100` - The Packet Structure of this Op Code is as follows: `{ ["type"]: Number }`.
 	1. The Number of `type` will always be `100`.
-1. `301` - The Packet Structure of this Op Code is as follows: `{ ["source"]: String, ["destination"]: String, ["data"]: Array, ["type"]: Number }` and the Array Structure of `data` is as follows: `{ ["label"]: String, ["profession"]: String, ["tool"]: String, ["modem"]: { ["side"]: String, ["present"]: Boolean, ["type"]: String }, ["broadcastNetwork"]: Number, ["fuel"]: { ["max"]: Number, ["current"]: Number, ["name"]: String, ["fuelPerItem"]: Number }, ["type"]: String, ["id"]: Number }`.
-	1. If Send by the Web Interface the String of `source` will be "client", if send by the Web-socket the String will be "server", if send by a Turtle this will be "turtle", if send by a Computer this will be "computer" and if send by a Pocket Computer this will be "pocket".
-	1. The String of `destination` will be the respective counterpart of the Recipient of this Packet.
-	1. The Number of `type` will always be `301`
+1. `301` - The Packet Structure of this Op Code is as follows: `{ ["data"]: Array, ["type"]: Number }` and the Array Structure of `data` is as follows: `{ ["label"]: String, ["profession"]: String, ["tool"]: String, ["modem"]: { ["side"]: String, ["present"]: Boolean, ["type"]: String }, ["broadcastNetwork"]: Number, ["fuel"]: { ["max"]: Number, ["current"]: Number, ["name"]: String, ["fuelPerItem"]: Number }, ["type"]: String, ["id"]: Number }`.
+	1. The Number of `type` will always be `301`.
 		1. `label` is always the device´s display name. The label can at any time be changed by the user and will need constant checking if its still correct.
 		1. `profession` is always the name of the category what kind of tasks the device is equipped to do. Only turtles can equip tools, therefore on Computers and Pocket Computers this will be empty.
 		1. `tool` is always the full Minecraft ID of the currently equipped tool of this turtle or empty if the device is not a turtle. The equipped tool directly decides a turtles "profession".
