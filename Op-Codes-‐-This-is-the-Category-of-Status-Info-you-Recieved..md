@@ -11,13 +11,14 @@ This is a Complete list of all Op Code Ranges and a brief description about Spec
 ***
 3. `300-399` Web Interface Communication to and from the Web-socket. (This Contains anything not covered by the `100` and `400` Range. Like Requesting Information about devices, what instruction/list of instructions the device should perform etc.)
 	1. `300` If send by the Web-socket the Web Interface has been given a new Device or List of Devices the User is allowed to Control. If send by the Web Interface this Informs the Web-socket what User has Logged in to the Web Interface.
-	2. `301` The Web Interface is Requesting all Data about a Specific Device.
-	3. `302` The Web Interface is Requesting the ID of a specific Device.
-	4. `303` The Web Interface is Requesting the Type of a specific Device.
-	5. `304` The Web Interface is Requesting the Label of a specific Device.
-	6. `305` The Web Interface is Requesting the Fuel of a specific Turtle.
-	7. `306` The Web Interface is Requesting the Modem of a specific Turtle/Computer.
-	8. `307` The Web Interface is Requesting the Tool of a specific Turtle.
-	9. `308` The Web Interface is Requesting the Broadcast Network of a specific Device.
+	2 `301` The Web Interface is Requesting all Data about all Devices.
+	3. `302` The Web Interface is Requesting all Data about a Specific Device.
+	4. `303` The Web Interface is Requesting the ID of a specific Device.
+	5. `304` The Web Interface is Requesting the Type of a specific Device.
+	6. `305` The Web Interface is Requesting the Label of a specific Device.
+	7. `306` The Web Interface is Requesting the Fuel of a specific Turtle.
+	8. `307` The Web Interface is Requesting the Modem of a specific Turtle/Computer.
+	9. `308` The Web Interface is Requesting the Tool of a specific Turtle.
+	10. `309` The Web Interface is Requesting the Broadcast Network of a specific Device.
 ***
 4. `400-499` All Error Codes are here, regardless if they are General Errors or Related to any of the other Ranges.
