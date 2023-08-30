@@ -15,4 +15,5 @@ Currently we have on the To-do List for the Web Socket:
 1. Sending Updates to the Web Interface as Data changes.
 
 Currently we have on to To-do List for the Devices:
-1.  Return all relevant Data after an individual Instruction has been completed if it was a Single Instruction Request, return after all Instructions have been completed if it was a Request with Multiple Instructions.
+1. Catch the Devies up to the Web Interface and the Websocket.
+2.  Return all relevant Data after an individual Instruction has been completed if it was a Single Instruction Request, return after all Instructions have been completed if it was a Request with Multiple Instructions.
